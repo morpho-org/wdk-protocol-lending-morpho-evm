@@ -1,2 +1,4 @@
 packages: []
 minimumReleaseAge: 10080
+overrides:
+  '@gelatonetwork/relay-sdk>axios': 1.22.0
