@@ -49,11 +49,6 @@
     "standard": "17.1.2",
     "typescript": "5.8.3"
   },
-  "overrides": {
-    "@gelatonetwork/relay-sdk": {
-      "axios": "^1.15.0"
-    }
-  },
   "files": [
     "index.js",
     "bare.js",
